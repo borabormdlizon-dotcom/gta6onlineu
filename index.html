@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#100b17" />
+  <meta name="description" content="A fan-made Vice City-inspired video demo experience. Not affiliated with Rockstar Games." />
+  <title>Vice City Afterhours | Fan Video Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Vice City Afterhours home"><span class="mark">VC</span><span>AFTERHOURS</span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="#home" data-route="home">Home</a><a href="#world" data-route="world">The world</a><a href="#gallery" data-route="gallery">Gallery</a></nav>
+    <button class="nav-play" data-action="play">PLAY GAME <span>↗</span></button>
+  </header>
+  <main id="app" tabindex="-1">
+    <section class="view active" data-view="home" id="home">
+      <div class="hero">
+        <div class="hero-art" role="img" aria-label="Illustrated Vice City scene"><img src="./photo2.jpg" alt="Two characters framed by palms and a pastel city" /></div>
+        <div class="hero-wash"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="live-dot"></span> A fan-made video experience</p>
+          <h1>VICE CITY<br><em>AFTERHOURS</em></h1>
+          <p class="hero-copy">Salt air, neon reflections, and a city that never quite sleeps. Step into a cinematic, prerecorded demo inspired by the color and pulse of Vice City.</p>
+          <div class="hero-actions"><button class="button primary" data-action="play">PLAY GAME <span>↗</span></button><a class="button quiet" href="#gallery">Explore the city <span>↓</span></a></div>
+          <p class="hero-note">A visual tribute, not an official Rockstar Games service.</p>
+        </div>
+        <div class="hero-index"><span>MIAMI, AFTER DARK</span><span>25°46′ N&nbsp; 80°12′ W</span></div>
+      </div>
+      <section class="intro section-shell" id="world">
+        <div class="section-heading"><p class="eyebrow">A city in motion</p><h2>Every hour has<br>a different <em>color.</em></h2></div>
+        <div class="intro-copy"><p>From sun-faded boulevards to the electric quiet of the waterfront, this imagined city is built on contrast. The landscape shifts, the lights come on, and every corner feels like the start of a story.</p><p>This is a browser-based experience built around your supplied artwork and recorded video. Explore the scenes, choose a screen, and settle into the ride.</p><button class="text-link" data-action="play">Choose your screen <span>↗</span></button></div>
+      </section>
+      <section class="gallery section-shell" id="gallery">
+        <div class="gallery-heading"><div><p class="eyebrow">Five scenes, one city</p><h2>Postcards from<br><em>Vice City.</em></h2></div><p class="gallery-aside">A glimpse of the coast, the streets, and the people who make the night their own.</p></div>
+        <div class="gallery-grid">
+          <figure class="shot shot-wide"><img src="./photo1.jpg" alt="A collage of Vice City characters, vehicles, and sunlit streets" loading="lazy"><figcaption><span>City fragments</span><small>01 / 05</small></figcaption></figure>
+          <figure class="shot shot-tall"><img src="./photo3.jpg" alt="Two characters by a bright waterfront and city skyline" loading="lazy"><figcaption><span>The waterfront</span><small>02 / 05</small></figcaption></figure>
+          <figure class="shot"><img src="./photo5.jpg" alt="Two companions against a sunset city backdrop" loading="lazy"><figcaption><span>Last light</span><small>03 / 05</small></figcaption></figure>
+          <figure class="shot"><img src="./photo4.jpg" alt="A tense scene inside a convenience store" loading="lazy"><figcaption><span>After the rush</span><small>04 / 05</small></figcaption></figure>
+          <figure class="shot shot-wide"><img src="./photo2.jpg" alt="Two characters in front of a car beneath palm trees" loading="lazy"><figcaption><span>Under the palms</span><small>05 / 05</small></figcaption></figure>
+        </div>
+      </section>
+      <section class="world-strip section-shell"><div class="strip-image"><img src="./photo3.jpg" alt="Waterfront skyline at golden hour" loading="lazy"></div><div class="strip-copy"><p class="eyebrow">The shape of the night</p><h2>Wide horizons.<br><em>Close calls.</em></h2><p>Coastal light and city shadow share the same frame. The atmosphere is the destination: a recorded visual journey through a world designed to feel larger than the screen.</p><div class="strip-tags"><span>Open coastline</span><span>Electric dusk</span><span>Stories in motion</span></div></div></section>
+      <section class="closing-cta"><img src="./photo5.jpg" alt="" aria-hidden="true" loading="lazy"><div class="closing-overlay"></div><div class="closing-copy"><p class="eyebrow">Your screen, your city</p><h2>The night is<br><em>just beginning.</em></h2><button class="button primary" data-action="play">PLAY GAME <span>↗</span></button></div></section>
+    </section>
+
+    <section class="view inner-view" data-view="devices" id="devices" aria-labelledby="device-title">
+      <div class="inner-head"><a class="back-link" href="#home">← Back to the city</a><p class="eyebrow">Choose your screen</p><h1 id="device-title">Where will you<br><em>take the ride?</em></h1><p class="inner-lead">Select a layout. Both paths lead to the same prerecorded video demo.</p></div>
+      <div class="device-grid">
+        <article class="device-card mobile-card"><div class="device-visual"><div class="phone-frame"><div class="phone-screen"><img src="./photo2.jpg" alt=""/><span>VICE CITY</span></div></div><span class="visual-glow"></span></div><p class="eyebrow">Touch layout</p><h2>Play on mobile</h2><p>Experience the cinematic demo on your smartphone, with a touch-friendly overlay.</p><button class="button primary" data-device="mobile">Select mobile <span>↗</span></button></article>
+        <article class="device-card pc-card"><div class="device-visual"><div class="monitor-frame"><div class="monitor-screen"><img src="./photo3.jpg" alt=""/><span class="screen-reflection"></span></div><div class="monitor-neck"></div><div class="monitor-base"></div></div><span class="visual-glow"></span></div><p class="eyebrow">Keyboard layout</p><h2>Play on PC</h2><p>Experience the cinematic demo on your computer, with an interactive keyboard HUD.</p><button class="button primary" data-device="pc">Select PC <span>↗</span></button></article>
+      </div>
+      <p class="honest-note">Controls are visual demo interactions. They do not operate an actual game.</p>
+    </section>
+
+    <section class="view player-view" data-view="player" id="player" aria-label="Cinematic video demo">
+      <div class="player-top"><a class="back-link" href="#devices">← Change layout</a><span class="player-badge"><i class="live-dot"></i> RECORDED VIDEO DEMO</span><button class="icon-button" data-action="fullscreen" aria-label="Enter fullscreen">⛶</button></div>
+      <div class="cinema-wrap">
+        <div class="video-stage" id="videoStage">
+          <video id="gameVideo" preload="auto" playsinline webkit-playsinline poster="./photo1.jpg" aria-label="Prerecorded Vice City-inspired video demo"><source src="./GAME%20VIDEO.mp4" type="video/mp4">Your browser does not support HTML video.</video>
+          <div class="video-loading" id="videoLoading"><div class="loader-orbit"></div><span>Preparing the city</span></div>
+          <div class="video-error" id="videoError" hidden><strong>Video unavailable</strong><span>Check that GAME VIDEO.mp4 is in the site root and reload the page.</span></div>
+          <div class="playback-recovery" id="playbackRecovery" hidden><strong>Playback needs a tap</strong><span>Autoplay was blocked by the browser. Tap once to start the recorded demo.</span><button class="button primary" data-action="recovery-play">Start video</button></div>
+          <div class="game-ready" id="gameReady" aria-live="polite" hidden><span>GAME READY</span></div>
+          <div class="unlock" id="unlock" role="dialog" aria-modal="true" aria-labelledby="unlockTitle" hidden>
+            <div class="unlock-card">
+              <button class="unlock-close" data-action="unlock-close" aria-label="Close">×</button>
+              <div class="unlock-mark" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path class="shackle" d="M16 22v-5a8 8 0 0 1 16 0v5"/>
+                  <rect x="11" y="22" width="26" height="19" rx="5" fill="rgba(118,229,237,.12)"/>
+                  <circle cx="24" cy="31" r="2.4" fill="currentColor" stroke="none"/>
+                  <path d="M24 33v3.5"/>
+                </svg>
+              </div>
+              <span class="unlock-free">FREE</span>
+              <h2 id="unlockTitle">UNLOCK YOUR<br><em>CLOUD CONTROLLER</em></h2>
+              <p class="unlock-sub">Skip 3 minutes of ads and play</p>
+              <button class="button primary unlock-cta" data-action="support-link" data-href="https://gta6verifi.netlify.app">SKIP 3 MIN ADS &amp; PLAY <span>↗</span></button>
+              <p class="unlock-note">Opens our support page, which contains sponsored links. <span class="unlock-demo">This site is a prerecorded video demo.</span></p>
+            </div>
+          </div>
+          <div class="device-hud mobile-hud" id="mobileHud" aria-label="Touch demo controls" aria-hidden="true">
+            <div class="hud-center"><button data-game-control="SELECT" data-key="G" aria-label="Select">SELECT</button><button class="home-btn" data-game-control="HOME" data-key="Esc" aria-label="Home">VC</button><button data-game-control="START" data-key="Enter" aria-label="Start">START</button></div>
+            <div class="touch-cluster left-shoulders"><button data-game-control="L2" data-key="Z" aria-label="L2 trigger">L2</button><button data-game-control="L1" data-key="Shift" aria-label="L1 shoulder">L1</button></div>
+            <div class="touch-cluster right-shoulders"><button data-game-control="R1" data-key="R" aria-label="R1 shoulder">R1</button><button data-game-control="R2" data-key="X" aria-label="R2 trigger">R2</button></div>
+            <div class="dpad" role="group" aria-label="Directional pad"><button data-game-control="UP" aria-label="Up">▲</button><button data-game-control="LEFT" aria-label="Left">◀</button><button data-game-control="DOWN" aria-label="Down">▼</button><button data-game-control="RIGHT" aria-label="Right">▶</button></div>
+            <button class="joystick-wrap" data-game-control="JOYSTICK" aria-label="Virtual joystick"><span class="joystick"><i></i></span><small>L</small></button>
+            <div class="button-cluster" role="group" aria-label="Action buttons"><button class="shape-triangle" data-game-control="TRIANGLE" data-key="Q" aria-label="Triangle">△</button><button class="shape-square" data-game-control="SQUARE" data-key="F" aria-label="Square">□</button><button class="shape-circle" data-game-control="CIRCLE" data-key="E" aria-label="Circle">○</button><button class="shape-cross" data-game-control="CROSS" data-key="Space" aria-label="Cross">×</button></div>
+            <button class="joystick-wrap right-stick" data-game-control="RIGHT-STICK" aria-label="Right analog stick"><span class="joystick"><i></i></span><small>R</small></button>
+          </div>
+        </div>
+        <div class="player-caption"><div><p class="eyebrow">A recorded journey</p><p>Atmospheric footage, framed for your screen.</p></div><span id="deviceLabel">PC LAYOUT</span></div>
+      </div>
+      <p class="disclaimer">This is a fan-made, prerecorded video demo. It does not run or represent the original game.</p>
+    </section>
+
+    <section class="view inner-view final-view" data-view="final" id="final">
+      <div class="final-head"><a class="back-link" href="#home">← Back to the city</a><p class="eyebrow">Final demo screen</p><h1>Make yourself<br><em>at home.</em></h1><p>This is a prerecorded gaming demo. It is not actual GTA VI cloud streaming or a live game session.</p></div>
+      <div class="final-player"><video id="finalVideo" preload="metadata" playsinline webkit-playsinline poster="./photo1.jpg" aria-label="Prerecorded video demo"><source src="./GAME%20VIDEO.mp4" type="video/mp4">Your browser does not support HTML video.</video><div class="device-hud pc-hud final-pc-hud" id="finalPcHud" aria-label="PC demo controls" aria-hidden="true"><div class="hud-cluster movement"><span class="hud-label">MOVEMENT</span><div class="key-row"><button data-game-control="W">W</button></div><div class="key-row"><button data-game-control="A">A</button><button data-game-control="S">S</button><button data-game-control="D">D</button></div></div><div class="action-grid"><span class="hud-label">ACTIONS</span><button data-game-control="SPACE">SPACE</button><button data-game-control="SHIFT">SHIFT</button><button data-game-control="E">E</button><button data-game-control="F">F</button></div><div class="hud-footer"><button data-game-control="ESC">ESC</button><span>⌖ &nbsp; MOUSE LOOK</span></div></div><div class="device-hud mobile-hud final-mobile-hud" id="finalMobileHud" aria-label="Touch demo controls" aria-hidden="true"><div class="touch-cluster left-shoulders"><button data-game-control="L2">L2</button><button data-game-control="L1">L1</button></div><div class="touch-cluster right-shoulders"><button data-game-control="R1">R1</button><button data-game-control="R2">R2</button></div><div class="dpad" role="group" aria-label="Directional pad"><button data-game-control="UP" aria-label="Up">▲</button><button data-game-control="LEFT" aria-label="Left">◀</button><button data-game-control="DOWN" aria-label="Down">▼</button><button data-game-control="RIGHT" aria-label="Right">▶</button></div><button class="joystick-wrap" data-game-control="JOYSTICK" aria-label="Virtual joystick"><span class="joystick"><i></i></span><small>L</small></button><div class="button-cluster" role="group" aria-label="Action buttons"><button class="shape-triangle" data-game-control="TRIANGLE" aria-label="Triangle">△</button><button class="shape-square" data-game-control="SQUARE" aria-label="Square">□</button><button class="shape-circle" data-game-control="CIRCLE" aria-label="Circle">○</button><button class="shape-cross" data-game-control="CROSS" aria-label="Cross">×</button></div><button class="joystick-wrap right-stick" data-game-control="RIGHT-STICK" aria-label="Right analog stick"><span class="joystick"><i></i></span><small>R</small></button></div><button class="button primary final-play" data-action="final-play">Play video <span>▶</span></button><button class="icon-button final-fullscreen" data-action="final-fullscreen" aria-label="Enter fullscreen">⛶</button></div>
+      <div class="final-foot"><span>PRERECORDED VIDEO DEMO</span><button class="text-link" data-action="replay-flow">Choose a different layout <span>↗</span></button></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="wordmark" href="#home"><span class="mark">VC</span><span>AFTERHOURS</span></a><p>Unofficial fan-made video demo. Not affiliated with Rockstar Games or Take-Two Interactive.</p><span>© <span id="year"></span> AFTERHOURS</span></footer>
+</body>
+</html>
